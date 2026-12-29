@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getloiter.pages.dev/sitemap.xml
