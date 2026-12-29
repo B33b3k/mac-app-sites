@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clatter.pages.dev/sitemap.xml
