@@ -45,3 +45,4 @@ Upload the whole directory every time. A deployment replaces the previous one, s
 - `index.html`: the page. One self-contained file, no external assets.
 - `sitemap.xml`: one URL, the site root.
 - `robots.txt`: allows crawling, points at the sitemap by absolute URL.
+- `og.png`: 1200x630 social preview image, used by `og:image` and `twitter:image`.
