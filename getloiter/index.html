@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loiter - A Mac app</title>
+<meta name="description" content="A realistic cat that lives along the bottom of your Mac&#x27;s screen.">
+<meta name="google-site-verification" content="JHyKFmRrKWpAm-G6hy0DncE12T8EbQqJLZJ8dc8FGOQ">
+<meta name="theme-color" content="#0e0f13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0f13'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='34' font-weight='700' fill='%23f4f4f5' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    background: #0e0f13; color: #f4f4f5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 48px 24px; }
+  .card { max-width: 620px; width: 100%; }
+  .app {
+    width: 88px; height: 88px; border-radius: 22px; display: grid; place-items: center;
+    background: linear-gradient(160deg, #26272e, #16171c);
+    border: 1px solid rgba(255,255,255,.08);
+    font-size: 42px; font-weight: 700; letter-spacing: -.02em;
+    box-shadow: 0 18px 40px rgba(0,0,0,.45);
+  }
+  h1 { font-size: clamp(38px, 7vw, 60px); line-height: 1.02; letter-spacing: -.03em; margin: 28px 0 14px; }
+  p.lead { font-size: clamp(17px, 2.2vw, 21px); line-height: 1.5; color: #b9bac2; margin: 0 0 28px; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill {
+    font-size: 13px; font-weight: 600; letter-spacing: .02em; padding: 8px 13px; border-radius: 999px;
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.09); color: #d7d8de;
+  }
+  .state { color: #f0c674; background: rgba(240,198,116,.09); border-color: rgba(240,198,116,.22); }
+  footer { padding: 22px 24px 30px; text-align: center; font-size: 13px; color: #6f7079; }
+  footer a { color: #9a9ba5; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.18); }
+  footer a:hover { color: #d7d8de; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="app" aria-hidden="true">L</div>
+    <h1>Loiter</h1>
+    <p class="lead">A realistic cat that lives along the bottom of your Mac&#x27;s screen.</p>
+    <div class="row">
+      <span class="pill">macOS</span>
+      <span class="pill state">In development</span>
+    </div>
+  </div>
+</main>
+<footer>Built by <a href="https://bibek.is-a.dev">Bibek Adhikari</a>. No download yet.</footer>
+</body>
+</html>
